@@ -1,1 +1,1 @@
-pyhanko==0.38.0
+pyhanko==0.38.2
